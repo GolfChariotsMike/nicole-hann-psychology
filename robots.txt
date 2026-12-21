@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.nicolehannpsychology.com.au/sitemap.xml

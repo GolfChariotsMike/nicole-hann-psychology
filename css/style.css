@@ -63,7 +63,13 @@ a:hover {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
+}
+
+picture {
+  display: block;
+  max-width: 100%;
 }
 
 /* ===== NAVIGATION ===== */
@@ -319,14 +325,19 @@ img {
   margin-bottom: 28px;
 }
 
-.hero-tagline {
+.hero-tagline,
+h1.hero-tagline {
   font-family: 'Inter', sans-serif;
   font-size: 0.8rem;
   font-weight: 500;
+  line-height: 1.75;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--primary);
+  margin-top: 0;
+  margin-right: 0;
   margin-bottom: 20px;
+  margin-left: 0;
 }
 
 .hero-body {
@@ -651,6 +662,10 @@ img {
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: var(--shadow);
+}
+
+.service-img picture {
+  width: 100%;
 }
 
 .service-img img {

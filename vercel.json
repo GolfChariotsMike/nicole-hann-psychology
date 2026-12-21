@@ -13,6 +13,44 @@
     { "source": "/selfesteem", "destination": "/", "permanent": true },
     { "source": "/blogs", "destination": "/", "permanent": true },
     { "source": "/blog", "destination": "/", "permanent": true },
-    { "source": "/mindfulness", "destination": "/", "permanent": true }
+    { "source": "/mindfulness", "destination": "/", "permanent": true },
+    { "source": "/seasonal-depression", "destination": "/", "permanent": true },
+    { "source": "/seasonal-depression/", "destination": "/", "permanent": true },
+    { "source": "/perfectionism", "destination": "/", "permanent": true },
+    { "source": "/perfectionism/", "destination": "/", "permanent": true },
+    { "source": "/articles", "destination": "/", "permanent": true },
+    { "source": "/articles/", "destination": "/", "permanent": true },
+    { "source": "/contact/", "destination": "/contact.html", "permanent": true },
+    { "source": "/services/", "destination": "/services.html", "permanent": true },
+    { "source": "/health-plans/", "destination": "/health-plans.html", "permanent": true },
+    { "source": "/about/", "destination": "/#about", "permanent": true },
+    { "source": "/nicole-hann-psychology/health-plans.html", "destination": "/health-plans.html", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "nicole-hann-psychology.vercel.app" }],
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }
+      ]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }
+      ]
+    },
+    {
+      "source": "/js/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }
+      ]
+    }
   ]
 }
